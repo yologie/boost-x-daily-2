@@ -1,21 +1,20 @@
-# Boost X Daily
+# Boost X — daily edition 2026-12-17
 
 [![make.fun · boost-x-daily-20261217-2000](https://make.fun/badge/boost-x-daily-20261217-2000.svg)](https://make.fun/bounty/boost-x-daily-20261217-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261217-2000)
 [![rank](https://make.fun/badge/boost-x-daily-20261217-2000/yologie/boost-x-daily-2/rank.svg)](https://make.fun/bounty/boost-x-daily-20261217-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261217-2000)
-[![reward](https://make.fun/badge/boost-x-daily-20261217-2000/yologie/boost-x-daily-2/reward.svg)](https://make.fun/bounty/boost-x-daily-20261217-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261217-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261217-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261217-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261217-2000)
 
-Entry for the make.fun bounty `boost-x-daily-20261217-2000`: four quote
-posts from @0xOgie boosting @makefunai's newest posts on X, each one
-quoting a different post from the bounty pool.
+Entry for make.fun's "Boost make.fun's newest posts on X" bounty
+(`boost-x-daily-20261217-2000`).
 
-`POSTS.json` at the repository root lists the four posts. `main.ts`
-(Node 22, standard library only) validates that list and copies
-`POSTS.json` byte for byte into the output directory
-(`MAKEFUN_OUTPUT_DIR`, else `MAKEFUN_BOT_DIR/output`, else `./out`).
+The entry itself lives on X: four quote posts from
+[@0xOgie](https://x.com/0xOgie), each quoting a different post from the
+@makefunai pool and carrying a play code, with each pool post liked from the
+same account. The four post URLs are listed in `POSTS.json`.
 
-## The posts
+Scoring is read from X at the deadline: every repost and quote of the four
+posts counts 2 points, every like counts 1, and views break ties. The top 50
+entries share the $100 reward pool.
 
-- https://x.com/0xOgie/status/2133731493294071862
-- https://x.com/0xOgie/status/2133731787373523129
-- https://x.com/0xOgie/status/2133732011269583175
-- https://x.com/0xOgie/status/2133732227788013852
+`main.ts` is the harness entry point — it validates `POSTS.json` and copies
+it into the output directory named by `MAKEFUN_OUTPUT_DIR`.
